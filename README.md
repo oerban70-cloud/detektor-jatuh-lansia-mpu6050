@@ -6,7 +6,7 @@ berbunyi keras di tempat, dan pesan peringatan langsung masuk ke Telegram
 keluarga. Tombol batal mematikan buzzer dan mengirim kabar bahwa orangnya
 baik-baik saja.
 
-Video penjelasan (60 detik): link menyusul setelah upload.
+Video penjelasan (60 detik): https://www.youtube.com/shorts/oEJGGN5QOFc
 
 ## Cara kerja
 
